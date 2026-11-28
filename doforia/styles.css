@@ -24,7 +24,8 @@ button, input { touch-action: manipulation; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { letter-spacing: -.055em; }
 .page { width: 100%; max-width: 1640px; margin: 0 auto; overflow-x: clip; }
-.wrap { width: calc(100% - 11.2%); margin-inline: auto; }
+.wrap { width: calc(100% - var(--section-gutter) - var(--section-gutter)); margin-inline: auto; }
+.page { --section-gutter: 5.6%; --section-column-gap: clamp(28px, 4.5vw, 72px); }
 .skip-link { position: absolute; z-index: 50; left: 16px; top: -100px; padding: 12px 18px; background: #111; color: white; }
 .skip-link:focus { top: 10px; }
 .button {
@@ -53,7 +54,7 @@ h1, h2, h3 { letter-spacing: -.055em; }
 
 /* Navigation */
 .site-header {
-  width: calc(100% - 11.2%);
+  width: calc(100% - var(--section-gutter) - var(--section-gutter));
   margin: 0 auto;
   min-height: 88px;
   display: flex;
@@ -460,15 +461,14 @@ h1, h2, h3 { letter-spacing: -.055em; }
 /* Closing & footer */
 .closing-section { border-top: 1px solid var(--line); padding-block: 75px 88px; display: flex; align-items: end; justify-content: space-between; gap: 25px; }
 .closing-section h2 { font-size: clamp(45px, 5vw, 75px); line-height: 1.08; margin: 20px 0 0; }
-.site-footer { border-top: 1px solid var(--line); padding: 24px 5.6%; display: flex; align-items: center; justify-content: space-between; gap: 25px; font-size: 11px; color: #777; }
+.site-footer { border-top: 1px solid var(--line); padding: 24px var(--section-gutter); display: flex; align-items: center; justify-content: space-between; gap: 25px; font-size: 11px; color: #777; }
 .footer-mark { display: flex; align-items: center; gap: 9px; color: #111; }
 .footer-mark strong { font-size: 17px; letter-spacing: -.05em; }
 .footer-mark span { margin-left: 8px; color: #777; font-size: 11px; }
 
 /* Laptop */
 @media (max-width: 1200px) {
-  .wrap { width: calc(100% - 9%); }
-  .site-header { width: calc(100% - 9%); }
+  .page { --section-gutter: 4.5%; }
   .hero { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 28px; }
   .hero h1 { font-size: clamp(48px, 5.5vw, 68px); }
   .desktop-content { grid-template-columns: 110px minmax(0,1fr); }
@@ -496,7 +496,7 @@ h1, h2, h3 { letter-spacing: -.055em; }
   .download-inner { gap: 30px; }
 }
 @media (max-width: 650px) {
-  .wrap, .site-header { width: calc(100% - 38px); }
+  .page { --section-gutter: 19px; }
   .site-header { padding-block: 13px; }
   .brand { font-size: 22px; gap: 8px; }
   .brand img { width: 29px; height: 29px; }
@@ -538,7 +538,7 @@ h1, h2, h3 { letter-spacing: -.055em; }
   .price { font-size: 43px; }
   .closing-section { padding-block: 58px; display: block; }
   .closing-section h2 { margin-bottom: 27px; }
-  .site-footer { flex-wrap: wrap; padding: 22px 19px; gap: 12px; }
+  .site-footer { flex-wrap: wrap; padding: 22px var(--section-gutter); gap: 12px; }
 }
 @media (max-width: 410px) {
   .desktop-content { grid-template-columns: 1fr; }
@@ -681,4 +681,46 @@ h1, h2, h3 { letter-spacing: -.055em; }
   .site-footer { color: #b4b4b4; }
   .footer-mark { color: #f4f4f4; }
   .footer-mark span { color: #b4b4b4; }
+}
+
+
+/* Shared section alignment grid
+   Keep full-width color bands, but align all primary content and column starts. */
+.hero,
+#features .features-inner,
+.ownership-inner,
+.shared-workspace-inner,
+.platform-inner,
+.demo-download,
+.system-heading-grid,
+.roadmap-heading {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--section-column-gap);
+}
+.hero-copy,
+.hero-preview,
+.features-copy,
+.ownership-copy,
+.shared-workspace-copy,
+.platform-inner > div,
+.download-copy,
+.demo-info {
+  min-width: 0;
+}
+.ownership-copy,
+.shared-workspace-copy { max-width: none; }
+.shared-workspace-visual { width: 100%; max-width: none; margin-inline: 0; }
+
+@media (max-width: 870px) {
+  .hero,
+  #features .features-inner,
+  .ownership-inner,
+  .shared-workspace-inner,
+  .platform-inner,
+  .demo-download,
+  .system-heading-grid,
+  .roadmap-heading {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+  }
 }
