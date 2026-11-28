@@ -1,50 +1,264 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
-  <title>Got A dot — Independent Software</title>
-  <meta name="description" content="Got A dot is an independent software studio building tools for everyday life. Explore Doforia, a local-first self-upgrade system.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://gotadot.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Got A dot">
-  <meta property="og:title" content="Got A dot — Independent Software">
-  <meta property="og:description" content="Independent software for everyday life. Discover Doforia.">
-  <meta property="og:url" content="https://gotadot.github.io/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Got A dot","url":"https://gotadot.github.io/"}</script>
-  <script>
-    const legacyIds = ["hero-title","preview","demo-tasks","progress-ring","task-percent","task-count","timer-display","timer-toggle","timer-reset","features","features-title","ownership","ownership-title","shared-workspace","shared-workspace-title","system","system-title","connected-actions","focus-automation","roadmap-title","platforms","platform-title","download","download-heading","demo-download-link","pricing","pricing-heading","free-release-conditions"];
-    if (legacyIds.includes(location.hash.slice(1))) location.replace("/doforia/" + location.search + location.hash);
-  </script>
-  <style>
-    :root{color-scheme:light dark;--bg:#fff;--ink:#141414;--muted:#626262;--line:#dedede;--soft:#f7f7f7}
-    @media(prefers-color-scheme:dark){:root{--bg:#111;--ink:#f4f4f4;--muted:#aaa;--line:#373737;--soft:#1b1b1b}}
-    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--ink);outline-offset:5px}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:24px 0}.brand{font-weight:750;letter-spacing:-.05em;font-size:24px}.nav{font-size:13px;color:var(--muted)}.hero{padding:clamp(72px,12vw,160px) 0 70px}.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:650;color:var(--muted);margin:0 0 20px}h1,h2,p{margin:0}h1{font-size:clamp(54px,10vw,106px);letter-spacing:-.085em;line-height:1.02;font-weight:750}.intro{max-width:560px;font-size:clamp(16px,2vw,21px);margin-top:26px;color:var(--muted)}.products{padding:0 0 84px}.section-label{padding-bottom:13px;border-bottom:1px solid var(--line)}.product{display:grid;grid-template-columns:1fr auto;align-items:center;gap:28px;padding:34px 0;border-bottom:1px solid var(--line)}.product-main{display:flex;align-items:flex-start;gap:22px}.product-icon{width:64px;height:64px;display:grid;place-items:center;background:#fff;border:1px solid #dedede;border-radius:12px;flex:none}.product-icon img{width:40px;height:40px}h2{font-size:34px;line-height:1.15;letter-spacing:-.045em}.product p{max-width:480px;font-size:15px;color:var(--muted);margin-top:8px}.product-meta{font-size:11px;font-weight:650;letter-spacing:.07em;color:var(--muted);margin-top:12px}.button{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:650;padding:14px 20px;border-radius:6px;white-space:nowrap}.button:hover{opacity:.8}.footer{border-top:1px solid var(--line);padding:24px 0 36px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}
-    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.hero{padding:76px 0 50px}.product{grid-template-columns:1fr;gap:24px}.product-icon{width:48px;height:48px}.product-icon img{width:30px;height:30px}.product-main{gap:14px}.button{justify-self:start}.footer{flex-wrap:wrap}}
-  </style>
-</head>
-<body>
-  <header class="top wrap" id="top"><a class="brand" href="/">Got A dot.</a><nav class="nav" aria-label="Main navigation"><a href="#products">Products</a></nav></header>
-  <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="brand-title">
-      <p class="eyebrow">GOT A DOT / INDEPENDENT SOFTWARE</p>
-      <h1 id="brand-title">Got A dot.</h1>
-      <p class="intro">Independent software built around people, their work, and the things that matter to them.</p>
-    </section>
-    <section class="products" id="products" aria-labelledby="products-title">
-      <p class="eyebrow section-label" id="products-title">PRODUCTS</p>
-      <article class="product">
-        <div class="product-main">
-          <div class="product-icon"><img src="/doforia/logo.svg" alt="" width="40" height="40"></div>
-          <div><h2><a href="/doforia/">Doforia</a></h2><p>A local-first self-upgrade system. Turn goals into Action, manage your focus, and make progress your own.</p><div class="product-meta">WINDOWS DEMO AVAILABLE / IN DEVELOPMENT</div></div>
-        </div>
-        <a class="button" href="/doforia/">Explore Doforia <span aria-hidden="true">↗</span></a>
-      </article>
-    </section>
-  </main>
-  <footer class="footer wrap"><span>© 2026 Got A dot</span><span>Independent software.</span></footer>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Got A dot — Experimental Studio</title>
+<meta name="description" content="Got A dot is an experimental studio. Discover Doforia, a local-first self-upgrade system.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gotadot.github.io/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/gotadot-mark.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Got A dot">
+<meta property="og:title" content="Got A dot — Experimental Studio">
+<meta property="og:description" content="A studio dedicated to making things you probably don’t need.">
+<meta property="og:url" content="https://gotadot.github.io/">
+<meta property="og:image" content="https://gotadot.github.io/assets/doforia-desktop-mockup.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Got A dot","url":"https://gotadot.github.io/","logo":"https://gotadot.github.io/gotadot-mark.svg"}</script>
+<script>(()=>{const legacyIds=["preview","demo-tasks","progress-ring","task-percent","task-count","timer-display","timer-toggle","timer-reset","features","features-title","ownership","ownership-title","shared-workspace","shared-workspace-title","system","system-title","connected-actions","focus-automation","roadmap-title","platforms","platform-title","download","download-heading","demo-download-link","pricing","pricing-heading","free-release-conditions"];if(legacyIds.includes(location.hash.slice(1)))location.replace("/doforia/"+location.search+location.hash);})();</script>
+<style>
+:root{--paper:#fff;--ink:#111;--red:#cf171b;--muted:#666;--line:#dedede;--soft:#f6f6f6;--max:1440px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:5px}svg{display:block}h1,h2,h3,p{margin:0}.wrap{max-width:var(--max);margin:auto;padding-inline:clamp(24px,5.5vw,86px)}.micro{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}.red{color:var(--red)}.muted{color:var(--muted)}.top{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px;font-size:21px;font-weight:750;letter-spacing:-.065em}.brand svg{width:34px;height:38px}.nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}.nav a:hover{color:var(--red)}.nav a:last-child{border-left:1px solid var(--line);padding-left:30px}.hero{display:grid;grid-template-columns:1.12fr .88fr;min-height:590px;border-bottom:1px solid var(--line)}.hero-copy{padding:78px 36px 82px 0;align-self:center}.eyebrow{display:flex;align-items:center;gap:9px;margin-bottom:34px}.dot{display:inline-block;background:var(--red);width:9px;height:9px;border-radius:50%;flex:none}.hero h1{font-size:clamp(65px,8.4vw,128px);font-weight:800;letter-spacing:-.093em;line-height:.88}.hero h1 span{display:block}.hero h1 span:last-child{margin-top:12px}.intro{max-width:455px;font-size:clamp(17px,1.55vw,22px);line-height:1.55;color:#555;margin-top:33px;letter-spacing:-.025em}.actions{display:flex;align-items:center;gap:24px;margin-top:36px}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:52px;background:var(--ink);color:white;font-size:14px;font-weight:650;padding:0 19px;transition:background .2s}.button:hover{background:var(--red)}.button svg,.text-link svg{width:16px;height:16px}.text-link{font-size:13px;font-weight:650;display:inline-flex;gap:8px;align-items:center}.text-link:hover{color:var(--red)}.hero-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:460px;border-left:1px solid var(--line);overflow:hidden;background-color:#fafafa;background-image:linear-gradient(#eaeaea 1px,transparent 1px),linear-gradient(90deg,#eaeaea 1px,transparent 1px);background-size:48px 48px}.art-top,.art-bottom{position:absolute;left:24px;right:24px;display:flex;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:.12em;color:#777;font-family:monospace}.art-top{top:23px}.art-bottom{bottom:22px}.art-logo{width:min(72%,340px);margin-top:-6px}.art-logo svg{width:100%;height:auto}.target{position:absolute;border:1px solid #d3d3d3;border-radius:50%;width:80%;aspect-ratio:1;max-width:390px;pointer-events:none}.cross{position:absolute;width:18px;height:18px;color:#888}.cross:before,.cross:after{content:"";position:absolute;background:currentColor}.cross:before{width:18px;height:1px;top:8px}.cross:after{width:1px;height:18px;left:8px}.cross.tl{top:58px;left:24px}.cross.br{bottom:55px;right:24px}.index-strip{display:flex;justify-content:space-between;align-items:center;padding-block:18px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.11em;color:var(--muted)}.products{padding-block:82px 92px}.section-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:30px}.section-top h2{font-size:clamp(38px,5vw,70px);line-height:1;letter-spacing:-.075em;font-weight:750;margin-top:14px}.section-top .micro{padding-bottom:6px}.product{display:grid;grid-template-columns:1fr 1.04fr;border:1px solid var(--ink)}.product-copy{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;align-items:flex-start;min-width:0}.product-num{color:var(--muted);margin-bottom:36px}.doforia-brand{display:flex;gap:14px;align-items:center}.doforia-brand svg{width:43px;height:43px}.doforia-brand h3{font-size:42px;letter-spacing:-.075em;line-height:1}.product-copy .summary{font-size:19px;line-height:1.5;letter-spacing:-.035em;margin-top:24px;max-width:360px}.product-copy .detail{font-size:14px;line-height:1.65;color:var(--muted);margin:16px 0 32px;max-width:380px}.product-copy .button{margin-top:auto}.status{margin-top:14px;font-size:11px;color:var(--muted);display:flex;align-items:center;gap:8px}.status .dot{width:6px;height:6px}.product-visual{background:#121212;color:#fff;display:flex;align-items:center;justify-content:center;padding:36px;position:relative;overflow:hidden;min-height:350px}.visual-label{position:absolute;top:20px;left:24px;color:#aaa;font-size:10px;letter-spacing:.13em}.app{width:min(100%,440px);border:1px solid #555;background:#fff;color:#111;border-radius:10px;overflow:hidden;box-shadow:0 14px 30px #0005;transform:rotate(-3deg)}.appbar{height:35px;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;gap:5px;padding:0 14px;font-size:9px;color:#777}.appbar i{width:6px;height:6px;border-radius:50%;background:#ccc}.appbar i:first-child{background:var(--red)}.appbar span{margin-left:8px}.appbody{display:grid;grid-template-columns:71px 1fr;min-height:230px}.sidebar{background:#f5f5f5;padding:16px 10px;font-size:9px;display:flex;flex-direction:column;gap:13px;border-right:1px solid #eee;color:#777}.sidebar strong{color:#111}.appmain{padding:21px 16px}.appmain h4{font-size:21px;letter-spacing:-.05em;margin:5px 0 18px}.appmain .micro{font-size:8px}.task{display:flex;align-items:center;gap:7px;font-size:11px;padding:11px 0;border-top:1px solid #eee}.task i{width:11px;height:11px;border:1px solid #999;border-radius:2px;flex:none}.task.done i{background:#111;border-color:#111;color:white;font-size:9px;text-align:center;font-style:normal}.task.done span{color:#999;text-decoration:line-through}.timer{margin-top:13px;border:1px solid #ddd;display:flex;align-items:center;justify-content:space-between;padding:11px;font-size:10px}.timer strong{font-size:18px}.timer b{background:#111;color:white;border-radius:4px;padding:5px 10px;font-size:9px}.visual-note{position:absolute;bottom:17px;right:24px;color:#aaa;font-size:10px}.about{background:var(--red);color:#fff}.about-inner{padding-block:64px 70px;display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;align-items:start}.about .micro{padding-top:12px;color:#fff}.about h2{font-size:clamp(36px,5.1vw,74px);line-height:1.04;letter-spacing:-.07em;font-weight:750;max-width:850px}.about p{font-size:16px;line-height:1.6;max-width:550px;margin-top:22px;color:#fff}.footer{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:114px}.footer .brand{font-size:17px}.footer .brand svg{width:25px;height:29px}.footer-copy{font-size:11px;color:var(--muted)}.footer a.toplink{font-size:12px;font-weight:bold}.footer a.toplink:hover{color:var(--red)}@media(max-width:900px){.hero{grid-template-columns:1fr 1fr;min-height:500px}.hero-copy{padding:58px 24px 58px 0}.hero h1{font-size:clamp(60px,9.2vw,100px)}.actions{flex-wrap:wrap;gap:16px}.hero-art{min-height:420px}.product-visual{padding:24px}.appbody{grid-template-columns:58px 1fr}.sidebar{padding:14px 7px}.appmain{padding:16px 12px}}@media(max-width:650px){.top{height:68px}.nav{gap:18px;font-size:12px}.nav a:last-child{padding-left:0;border:0}.brand{font-size:18px;gap:8px}.brand svg{width:27px;height:30px}.hero{grid-template-columns:1fr}.hero-copy{padding:54px 0 40px}.hero h1{font-size:clamp(68px,13vw,95px)}.eyebrow{margin-bottom:23px}.intro{margin-top:24px}.actions{margin-top:26px}.hero-art{border-left:0;border-top:1px solid var(--line);min-height:340px}.art-logo{width:55%;max-width:230px}.target{width:68%;max-width:280px}.index-strip{font-size:9px;gap:12px}.products{padding-block:52px 58px}.section-top{margin-bottom:20px}.section-top>.micro{display:none}.product{grid-template-columns:1fr}.product-copy{padding:27px}.product-num{margin-bottom:26px}.product-visual{min-height:320px;padding:29px 22px}.about-inner{grid-template-columns:1fr;gap:18px;padding-block:45px 50px}.about .micro{padding:0}.footer{min-height:100px;flex-wrap:wrap;gap:12px;padding-block:22px}.footer-copy{order:3;width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* V2 — the brand wordmark, story, and contact form */
+.brand{letter-spacing:-.025em}.hero h1{letter-spacing:-.035em;line-height:.96}.hero h1>span.hero-line{display:block}.hero h1>span.hero-line:last-child{margin-top:7px}.hero h1 .wordmark-dot{display:inline-block;width:.49em;height:.49em;border-radius:50%;background:var(--red);vertical-align:.015em;margin-inline:.035em .04em}.section-top h2,.about h2{letter-spacing:-.045em}.doforia-brand h3{letter-spacing:-.04em}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center;padding-block:76px;border-bottom:1px solid var(--line)}.story-photo{position:relative;aspect-ratio:5/4;min-height:270px;background:#ededed;border:1px solid #ddd;color:#a2a2a2;display:grid;place-items:center;overflow:hidden;background-image:linear-gradient(135deg,#f2f2f2,#e3e3e3)}.story-photo>svg{width:26%;max-width:132px}.photo-top{position:absolute;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;color:#777;font-size:10px}.photo-caption{position:absolute;left:20px;bottom:18px;font-size:10px;color:#777}.story-copy h2{font-size:clamp(38px,5vw,70px);letter-spacing:-.045em;line-height:1.04;margin-top:14px}.story-copy p:not(.micro){font-size:15px;line-height:1.75;color:var(--muted);margin-top:16px;max-width:490px}.story-copy p.story-lead{font-size:20px;color:var(--ink);font-weight:600;line-height:1.45;margin-top:22px}.story-copy .text-link{margin-top:24px}
+.contact-side p{font-size:15px;margin:25px 0 10px;max-width:230px}.contact-email{display:inline-block;font-weight:650;font-size:14px;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}.contact-form{margin-top:36px;border-top:1px solid #ffffff66;padding-top:28px;max-width:650px;display:grid;gap:18px}.contact-form h3{font-size:28px;letter-spacing:-.035em}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact-form label{display:grid;gap:8px;font-size:12px;font-weight:650;min-width:0}.contact-form label span{font-weight:400;opacity:.8;display:inline}.contact-form input,.contact-form textarea{width:100%;min-width:0;border:1px solid #fff9;background:#fff;color:#111;font:400 15px/1.5 Arial,sans-serif;padding:12px 14px;border-radius:0}.contact-form textarea{resize:vertical;min-height:120px}.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #111;outline-offset:2px}.contact-submit{border:0;justify-self:start;cursor:pointer;min-width:170px}.contact-submit:hover{background:#fff;color:#111}.contact-form p.form-help{font-size:12px;line-height:1.6;margin:0;max-width:460px}.contact a:focus-visible,.contact button:focus-visible{outline-color:#fff}.contact .about-inner{align-items:start}
+@media(max-width:650px){.nav{gap:13px;font-size:11px}.brand{font-size:17px;white-space:nowrap}.story{grid-template-columns:1fr;gap:30px;padding-block:48px}.story-photo{min-height:0;aspect-ratio:5/3}.story-copy h2{font-size:43px}.contact-side p{max-width:none;margin-top:12px}.contact-form{margin-top:25px}.form-row{grid-template-columns:1fr}.hero h1{letter-spacing:-.035em}.contact-form input,.contact-form textarea{font-size:16px}}@media(max-width:360px){.nav{gap:10px}.brand{font-size:15px}.brand svg{width:23px;height:26px}.wrap{padding-inline:18px}}
+
+/* V3 — Members */
+.members{padding-block:72px 76px;border-bottom:1px solid var(--line)}
+.member-card{display:grid;grid-template-columns:minmax(180px,240px) minmax(0,1fr);max-width:670px;border:1px solid var(--line)}
+.member-portrait{position:relative;aspect-ratio:1;display:grid;place-items:center;background:var(--soft);border-right:1px solid var(--line);overflow:hidden}
+.member-initial{font-size:clamp(68px,10vw,112px);font-weight:800;line-height:1;letter-spacing:-.07em}
+.member-portrait .dot{position:absolute;top:16px;right:16px;width:10px;height:10px}
+.member-portrait .micro{position:absolute;bottom:15px;left:15px;color:var(--muted);font-size:9px}
+.member-info{padding:clamp(24px,4vw,46px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
+.member-info h3{font-size:clamp(32px,4.5vw,57px);line-height:1;letter-spacing:-.035em;font-weight:750}
+.member-info .role{font-size:16px;font-weight:600;color:var(--red)}
+@media(max-width:650px){.members{padding-block:48px 54px}.member-card{grid-template-columns:minmax(100px,40%) minmax(0,1fr)}.member-portrait .micro{font-size:8px;bottom:10px;left:10px}.member-info{padding:20px;gap:9px}.member-info .role{font-size:14px}.member-initial{font-size:68px}.top{gap:10px}.nav{gap:12px}}
+@media(max-width:430px){.top{height:auto;min-height:68px;flex-wrap:wrap;padding-block:12px;gap:12px}.nav{width:100%;justify-content:space-between;gap:8px;padding-top:6px}.member-info h3{font-size:30px}.member-portrait .micro{letter-spacing:.06em}}
+
+
+/* V5 — Sticky navigation, smooth scrolling and contextual pointer */
+html{scroll-padding-top:calc(var(--header-height,82px) + 14px)}
+body>header.wrap{position:sticky;top:0;z-index:100;background:var(--paper);isolation:isolate}
+body>header.wrap::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);background:var(--paper);z-index:-1;pointer-events:none}
+html.motion-ready{scroll-behavior:auto}
+#brand-cursor{position:fixed;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--red);pointer-events:none;z-index:9999;opacity:0;transform:translate3d(-100px,-100px,0);transition:background-color .12s,width .15s,height .15s;will-change:transform}
+#brand-cursor.on-red{background:#111}
+#brand-cursor.is-link{width:20px;height:20px}
+html.dot-cursor,html.dot-cursor *{cursor:none!important}
+html.dot-cursor :is(input,textarea,[contenteditable=true]),html.dot-cursor :is(input,textarea,[contenteditable=true]) *{cursor:text!important}
+html.dot-cursor #brand-cursor.visible{opacity:1}
+.motion-ready .scroll-reveal{opacity:.65;transform:translateY(24px);transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s ease}
+.motion-ready .scroll-reveal.is-visible,.motion-ready .scroll-reveal:focus-within{opacity:1;transform:translateY(0)}
+.motion-ready .hero-art .art-logo{transform:translateY(var(--hero-shift,0px));will-change:transform}
+.motion-ready .product-visual .app{transform:translateY(var(--product-shift,0px)) rotate(-3deg);will-change:transform}
+@media (pointer:coarse),(hover:none){#brand-cursor{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-ready .scroll-reveal{opacity:1;transform:none}.motion-ready .hero-art .art-logo{transform:none}.motion-ready .product-visual .app{transform:rotate(-3deg)}}
+
+/* Doforia desktop mockup — preserve the existing product card. */
+.product-visual-photo{padding:48px 24px;}
+.product-mockup{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;}
+.motion-ready .product-visual-photo .product-mockup{transform:translateY(var(--product-shift,0px));will-change:transform}
+@media(max-width:700px){.product-visual-photo{min-height:0;padding:43px 15px;}.product-visual-photo .visual-label{left:15px}.product-visual-photo .visual-note{right:15px}}
+@media(prefers-reduced-motion:reduce){.motion-ready .product-visual-photo .product-mockup{transform:none}}
+</style></head>
+<body id="top"><header class="wrap"><div class="top"><a href="#top" class="brand" aria-label="Got A dot home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 122" role="img" aria-label="Got A dot logo">
+  <g fill="currentColor">
+    <path d="M18 24H30L32 12H45L42.5 25C36.5 25.8 31 27.6 29 32L25.2 52L30 50L33.7 32.7H42.7L44.4 24H54.5L52 34C45.8 34.7 42.9 36.5 41.8 41.3L39.2 49H44.9L47 39H55L57 30H66L63.8 39.5C58.1 40.1 55.3 42.9 54.1 47.4L53.4 51.5L60.2 56.5L52.5 66.2C46.4 61.7 40.7 60 34.9 61.8C25.3 64.5 19.1 72.1 19.1 81.4C19.1 93.1 28.1 102.8 39.8 102.8C46.4 102.8 51.8 100 55.9 95.1L66 102.4C59.1 110.8 49.7 115.3 39.1 115.3C20.8 115.3 6.9 101.1 6.9 83C6.9 78.3 7.5 75.1 8.5 69.9Z"/>
+    <path d="M43.8 81.1H73.3C73.1 87.1 71.2 93.2 68.6 98.1Z"/>
+    <path d="M76.7 27.7H89.3L91.2 44.2H109.3L113 54H92.5L100.2 117.3H87.3L80.7 64.9C80 58.2 76.8 54 70.1 54H65.8L61.9 44.2H78.6Z"/>
+  </g>
+  <circle cx="67.1" cy="69" r="6.25" fill="#cf171b"/>
+</svg>
+<span>Got A dot</span></a><nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#members">Members</a><a href="#products">Products</a><a href="#contact">Contact</a></nav></div></header>
+<main><div class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow micro"><span class="dot"></span> Experimental studio</div><h1 id="hero-title" aria-label="Got A dot"><span class="hero-line">Got</span><span class="hero-line">A d<i class="wordmark-dot" aria-hidden="true"></i>t</span></h1><p class="intro">A studio dedicated to making things you probably don’t need.</p><div class="actions"><a class="button" href="#products">Explore our products <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="text-link" href="#about">About the studio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div><div class="hero-art" aria-label="Got A dot brand symbol"><div class="art-top"><span>GOT A DOT</span><span>MARK / 01</span></div><div class="target"></div><i class="cross tl"></i><i class="cross br"></i><div class="art-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 122" role="img" aria-label="Got A dot logo">
+  <g fill="currentColor">
+    <path d="M18 24H30L32 12H45L42.5 25C36.5 25.8 31 27.6 29 32L25.2 52L30 50L33.7 32.7H42.7L44.4 24H54.5L52 34C45.8 34.7 42.9 36.5 41.8 41.3L39.2 49H44.9L47 39H55L57 30H66L63.8 39.5C58.1 40.1 55.3 42.9 54.1 47.4L53.4 51.5L60.2 56.5L52.5 66.2C46.4 61.7 40.7 60 34.9 61.8C25.3 64.5 19.1 72.1 19.1 81.4C19.1 93.1 28.1 102.8 39.8 102.8C46.4 102.8 51.8 100 55.9 95.1L66 102.4C59.1 110.8 49.7 115.3 39.1 115.3C20.8 115.3 6.9 101.1 6.9 83C6.9 78.3 7.5 75.1 8.5 69.9Z"/>
+    <path d="M43.8 81.1H73.3C73.1 87.1 71.2 93.2 68.6 98.1Z"/>
+    <path d="M76.7 27.7H89.3L91.2 44.2H109.3L113 54H92.5L100.2 117.3H87.3L80.7 64.9C80 58.2 76.8 54 70.1 54H65.8L61.9 44.2H78.6Z"/>
+  </g>
+  <circle cx="67.1" cy="69" r="6.25" fill="#cf171b"/>
+</svg>
+</div><div class="art-bottom"><span>INDEPENDENT BY DESIGN</span><span>01 — 01</span></div></div></section><div class="index-strip"><span>DESIGN × TECHNOLOGY</span><span>BUILT WITH PURPOSE <span class="red">●</span></span></div><section class="story" id="about" aria-labelledby="about-title">
+  <div class="story-photo" role="img" aria-label="Temporary studio photograph placeholder">
+    <div class="photo-top micro"><span>GOT A DOT / STUDIO</span><span>01</span></div>
+    <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="15" y="13" width="90" height="64" rx="1"/><circle cx="81" cy="31" r="8"/><path d="m15 61 26-25 20 20 13-12 31 28"/></svg>
+    <span class="photo-caption micro">Studio photograph / placeholder</span>
+  </div>
+  <div class="story-copy">
+    <p class="micro muted"><span class="red">01</span> / Who we are</p>
+    <h2 id="about-title">What is<br>Got A dot?</h2>
+    <p class="story-lead">Good ideas often begin with a small dot.</p>
+    <p>Got A dot is an experimental studio exploring the intersection of design and technology. We start with everyday problems, question familiar ways of doing things, and turn ideas into tools that are useful in real life.</p>
+    <p>Our approach is simple: build with intention, stay curious, and give people more control over the way they live, work, and grow.</p>
+    <a class="text-link" href="#products">See what we build <span aria-hidden="true">→</span></a>
+  </div>
+</section><section class="members" id="members" aria-labelledby="members-title">
+  <div class="section-top"><div><p class="micro muted"><span class="red">02</span> / Members</p><h2 id="members-title">Meet the team.</h2></div><span class="micro muted">01 / Member</span></div>
+  <article class="member-card">
+    <div class="member-portrait" aria-hidden="true"><span class="dot"></span><span class="member-initial">Q</span><span class="micro">Member / 01</span></div>
+    <div class="member-info"><span class="micro muted">Got A dot / 01</span><h3>QUION</h3><p class="role">Founder</p></div>
+  </article>
+</section><section class="products" id="products"><div class="section-top"><div><p class="micro muted"><span class="red">03</span> / Products</p><h2>What we build.</h2></div><span class="micro muted">01 / Currently featured</span></div><article class="product"><div class="product-copy"><span class="micro product-num">01 / Productivity</span><div class="doforia-brand"><svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Doforia icon</title>
+  <desc id="desc">Smiling ofo brand symbol, black on transparent background.</desc>
+  <g fill="currentColor">
+    <path id="small-o" d="M 84 165
+C 116 164 143 190 143 222
+C 143 254 116 280 84 280
+C 52 280 26 255 26 222
+C 26 190 52 165 84 165 Z
+M 84 187
+C 104 187 120 202 120 222
+C 120 242 104 258 84 258
+C 64 258 48 242 48 222
+C 48 202 64 187 84 187 Z" fill-rule="evenodd"/>
+    <path id="f" d="M 283 19
+C 260 11 232 13 207 31
+C 182 49 165 78 155 119
+L 108 140 L 115 159 L 152 143
+C 151 187 158 224 173 262
+L 194 256
+C 181 213 173 170 175 133
+L 230 108 L 224 89 L 181 108
+C 190 72 210 48 235 39
+C 263 29 287 39 302 71
+L 322 62
+C 314 42 302 26 283 19 Z" fill-rule="evenodd"/>
+    <path id="large-o" d="M 297 95
+C 341 95 375 129 375 173
+C 375 216 341 251 297 251
+C 253 251 218 217 218 173
+C 218 129 253 95 297 95 Z
+M 297 118
+C 328 118 353 142 353 173
+C 353 203 328 228 297 228
+C 266 228 241 203 241 173
+C 241 142 266 118 297 118 Z" fill-rule="evenodd"/>
+    <path id="smile" d="M 375 253 L 42 300
+C 66 361 122 391 178 396
+C 241 401 288 382 324 352
+C 353 326 369 290 375 253 Z
+M 342 281 L 79 318
+C 112 357 157 374 199 373
+C 264 375 320 337 342 281 Z" fill-rule="evenodd"/>
+  </g>
+</svg>
+<h3>Doforia</h3></div><p class="summary">Turn goals into Action.</p><p class="detail">A local-first self-upgrade system by Got A dot, built around tasks, habits, focus, and meaningful progress. Designed around your life, not a platform.</p><a class="button" href="https://gotadot.github.io/doforia/">Discover Doforia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="status"><span class="dot"></span> Free Windows Demo available</div></div><div class="product-visual product-visual-photo"><span class="visual-label">DOFORIA / DESKTOP PREVIEW</span><img class="product-mockup" src="/assets/doforia-desktop-mockup.jpg" alt="Doforia desktop workspace displayed on a computer monitor" width="1448" height="1086" loading="lazy" decoding="async"><span class="visual-note">DEVELOPER MODE / PRODUCT MOCKUP</span></div></article></section></div><section class="about contact" data-cursor="black" id="contact" aria-labelledby="contact-title">
+  <div class="wrap about-inner">
+    <div class="contact-side"><span class="micro">04 / Contact</span><p>Questions, feedback or an idea worth exploring?</p><a class="contact-email" href="mailto:gotadotstudio@gmail.com">gotadotstudio@gmail.com</a></div>
+    <div><h2 id="contact-title">Useful by design.<br>Independent by choice.</h2><p>We build tools that give people more control over their digital lives, with thoughtful design and practical technology.</p>
+      <form class="contact-form" id="contact-form">
+        <h3>Let's talk.</h3>
+        <div class="form-row"><label for="contact-name">Your name <span>(optional)</span><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" placeholder="Name"></label><label for="contact-email">Your email <span>(optional)</span><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com"></label></div>
+        <label for="contact-message">Message<textarea id="contact-message" name="message" rows="5" maxlength="3000" required placeholder="Tell us what's on your mind."></textarea></label>
+        <button class="button contact-submit" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+        <p class="form-help" id="form-help">Opens your email app with your message ready to send. Nothing is submitted automatically.</p>
+      </form>
+    </div>
+  </div>
+</section></main><footer class="wrap"><div class="footer"><a class="brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 122" role="img" aria-label="Got A dot logo">
+  <g fill="currentColor">
+    <path d="M18 24H30L32 12H45L42.5 25C36.5 25.8 31 27.6 29 32L25.2 52L30 50L33.7 32.7H42.7L44.4 24H54.5L52 34C45.8 34.7 42.9 36.5 41.8 41.3L39.2 49H44.9L47 39H55L57 30H66L63.8 39.5C58.1 40.1 55.3 42.9 54.1 47.4L53.4 51.5L60.2 56.5L52.5 66.2C46.4 61.7 40.7 60 34.9 61.8C25.3 64.5 19.1 72.1 19.1 81.4C19.1 93.1 28.1 102.8 39.8 102.8C46.4 102.8 51.8 100 55.9 95.1L66 102.4C59.1 110.8 49.7 115.3 39.1 115.3C20.8 115.3 6.9 101.1 6.9 83C6.9 78.3 7.5 75.1 8.5 69.9Z"/>
+    <path d="M43.8 81.1H73.3C73.1 87.1 71.2 93.2 68.6 98.1Z"/>
+    <path d="M76.7 27.7H89.3L91.2 44.2H109.3L113 54H92.5L100.2 117.3H87.3L80.7 64.9C80 58.2 76.8 54 70.1 54H65.8L61.9 44.2H78.6Z"/>
+  </g>
+  <circle cx="67.1" cy="69" r="6.25" fill="#cf171b"/>
+</svg>
+<span>Got A dot</span></a><span class="footer-copy">© 2026 Got A dot</span><a class="toplink" href="#top">Back to top ↑</a></div></footer><div id="brand-cursor" aria-hidden="true"></div><script>
+const contactForm = document.getElementById('contact-form');
+contactForm.addEventListener('submit', function(event) {
+  event.preventDefault();
+  const data = new FormData(contactForm);
+  const name = String(data.get('name') || '').trim();
+  const email = String(data.get('email') || '').trim();
+  const message = String(data.get('message') || '').trim();
+  if (!message) { document.getElementById('contact-message').focus(); return; }
+  const body = message + (name ? '\n\nName: ' + name : '') + (email ? '\nEmail: ' + email : '');
+  window.location.href = 'mailto:gotadotstudio@gmail.com?subject=' + encodeURIComponent('Got A dot website enquiry') + '&body=' + encodeURIComponent(body);
+});
+
+(() => {
+  const root = document.documentElement;
+  const header = document.querySelector('body > header');
+  const cursor = document.getElementById('brand-cursor');
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const sections = document.querySelectorAll('.story-photo,.story-copy,.members .section-top,.member-card,.products .section-top,.product,.contact .about-inner');
+  const heroArt = document.querySelector('.hero-art');
+  const productArt = document.querySelector('.product-visual');
+  const editable = 'input,textarea,select,[contenteditable=true]';
+  let px = -100, py = -100, pointerKnown = false, scrollTarget = window.scrollY, scrollFrame = 0;
+  let observer;
+  const updateHeader = () => root.style.setProperty('--header-height',header.getBoundingClientRect().height + 'px');
+  updateHeader();
+  if ('ResizeObserver' in window) new ResizeObserver(updateHeader).observe(header);
+  else window.addEventListener('resize',updateHeader);
+  function hideCursor(){cursor.classList.remove('visible');root.classList.remove('dot-cursor');pointerKnown=false;}
+  function updateCursor(){
+    if(!pointerKnown || !fine.matches) return;
+    const el=document.elementFromPoint(px,py);
+    if(!el || el.closest(editable)) {cursor.classList.remove('visible');root.classList.remove('dot-cursor');return;}
+    root.classList.add('dot-cursor');
+    cursor.classList.toggle('on-red',!!el.closest('[data-cursor=black]') || getComputedStyle(el).backgroundColor === 'rgb(207, 23, 27)');
+    cursor.classList.toggle('is-link',!!el.closest('a,button,[role=button]'));
+    cursor.style.transform=`translate3d(${px}px,${py}px,0) translate(-50%,-50%)`;
+    cursor.classList.add('visible');
+  }
+  window.addEventListener('pointermove', e=>{if(e.pointerType!=='mouse'||!fine.matches){hideCursor();return;}px=e.clientX;py=e.clientY;pointerKnown=true;updateCursor();},{passive:true});
+  document.addEventListener('pointerout',e=>{if(!e.relatedTarget)hideCursor();});
+  window.addEventListener('blur',hideCursor);
+  function updateParallax(){
+    if(!root.classList.contains('motion-ready'))return;
+    for(const [el,key,limit] of [[heroArt,'--hero-shift',25],[productArt,'--product-shift',18]]){
+      if(!el)continue;
+      const r=el.getBoundingClientRect();
+      if(r.bottom<0||r.top>innerHeight)continue;
+      const amount=Math.max(-limit,Math.min(limit,(innerHeight/2-(r.top+r.height/2))*.045));
+      el.style.setProperty(key,amount.toFixed(1)+'px');
+    }
+  }
+  let paintFrame=0;
+  window.addEventListener('scroll',()=>{if(!paintFrame)paintFrame=requestAnimationFrame(()=>{paintFrame=0;updateCursor();updateParallax();});if(!scrollFrame)scrollTarget=scrollY;},{passive:true});
+  function cancelWheel(){if(scrollFrame)cancelAnimationFrame(scrollFrame);scrollFrame=0;scrollTarget=scrollY;}
+  function tick(){
+    const distance=scrollTarget-scrollY;
+    if(Math.abs(distance)<1.2){window.scrollTo({top:scrollTarget,behavior:'instant'});scrollFrame=0;return;}
+    const step=Math.sign(distance)*Math.max(1,Math.abs(distance)*.19);
+    window.scrollTo({top:scrollY+step,behavior:'instant'});
+    scrollFrame=requestAnimationFrame(tick);
+  }
+  window.addEventListener('wheel',e=>{
+    if(reduced.matches||!fine.matches||e.ctrlKey||e.shiftKey||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.target.closest(editable))return;
+    if(!e.cancelable)return;
+    let delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?innerHeight:1);
+    if(!delta)return;
+    e.preventDefault();
+    if(!scrollFrame)scrollTarget=scrollY;
+    scrollTarget=Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,scrollTarget+delta));
+    if(!scrollFrame)scrollFrame=requestAnimationFrame(tick);
+  },{passive:false});
+  window.addEventListener('keydown',e=>{if(['Tab','ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(e.key))cancelWheel();if(e.key==='Tab')hideCursor();});
+  window.addEventListener('pointerdown',cancelWheel,{passive:true});
+  window.addEventListener('touchstart',cancelWheel,{passive:true});
+  window.addEventListener('resize',cancelWheel,{passive:true});
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]');if(!a||!root.classList.contains('motion-ready')||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    const id=a.getAttribute('href').slice(1);const target=document.getElementById(id);if(!target)return;
+    cancelWheel();e.preventDefault();history.pushState(null,'','#'+id);target.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  function configureMotion(){
+    cancelWheel();if(observer)observer.disconnect();
+    root.classList.toggle('motion-ready',!reduced.matches);
+    if(!reduced.matches && 'IntersectionObserver' in window){
+      observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}}),{threshold:.08});
+      sections.forEach(el=>{el.classList.add('scroll-reveal');if(el.getBoundingClientRect().top<innerHeight*.9)el.classList.add('is-visible');if(!el.classList.contains('is-visible'))observer.observe(el);});
+    }else sections.forEach(el=>el.classList.add('is-visible'));
+    updateParallax();
+  }
+  fine.addEventListener('change',()=>{hideCursor();cancelWheel();});reduced.addEventListener('change',configureMotion);
+  configureMotion();
+})();
+</script></body></html>
