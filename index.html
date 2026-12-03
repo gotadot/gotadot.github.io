@@ -64,6 +64,7 @@ body>header .top .nav a:is(:hover,:focus-visible){background:var(--red);color:#f
 .landing-inner{max-width:var(--max);margin-inline:auto;min-height:inherit;display:flex;align-items:center;padding:150px clamp(24px,5.5vw,86px) 90px}
 .landing-copy{width:58%;max-width:720px;position:relative}
 .landing-label{font-size:14px;font-weight:500;letter-spacing:.035em;line-height:1.5;color:#555;margin-bottom:36px}
+.landing-label-dot{color:var(--red);font-weight:700}
 .landing h1{font-size:clamp(112px,15.5vw,224px);font-weight:500;line-height:.83;letter-spacing:-.085em;margin:0 0 28px -.055em}
 .landing h1>span{display:block}
 .landing h1>span+span{margin-top:.06em}
@@ -190,7 +191,7 @@ html.dot-cursor #brand-cursor.visible{opacity:1}
   <div class="landing-visual" aria-hidden="true"><img src="/assets/gotadot-about-statue.jpg" alt="" width="1199" height="1312" fetchpriority="high" decoding="async"></div>
   <div class="landing-inner">
     <div class="landing-copy">
-      <p class="landing-label">Independent experimental studio</p>
+      <p class="landing-label" lang="zh">有<span class="landing-label-dot">點</span>实验工作室</p>
       <h1 id="hero-title" aria-label="Got A dot"><span>Got A</span><span>d<span class="landing-letter-o">o</span>t</span></h1>
       <p class="landing-description">A studio dedicated to making things you probably don’t need.</p>
       <a class="landing-explore" href="#about">Explore the studio<span class="explore-line" aria-hidden="true"></span></a>
