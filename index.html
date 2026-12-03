@@ -112,7 +112,7 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 .is-menu-open .menu-icon::before{top:7px;transform:rotate(45deg)}
 .is-menu-open .menu-icon::after{top:7px;transform:rotate(-45deg)}
 .landing{position:relative;isolation:isolate;overflow:hidden;min-height:760px;min-height:max(760px,100svh);background:#f5f5f3}
-.landing-visual{position:absolute;inset:0 0 0 36%;z-index:-2;overflow:hidden;transform:translateY(10%)}
+.landing-visual{position:absolute;inset:0 0 0 36%;z-index:-2;overflow:hidden;--image-offset:10%;transform:translateY(var(--image-offset))}
 .landing-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.04)}
 .landing::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#f5f5f3 0%,#f5f5f3 27%,#f5f5f3e0 35%,#f5f5f350 49%,#f5f5f300 64%),linear-gradient(0deg,#f5f5f3 0%,#f5f5f300 20%)}
 .landing-inner{max-width:var(--max);margin-inline:auto;min-height:inherit;display:flex;align-items:center;padding:150px clamp(24px,5.5vw,86px) 90px}
@@ -127,6 +127,9 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 .landing-explore:hover{color:var(--red);border-color:var(--red)}
 .explore-line{width:34px;height:1px;background:currentColor;transition:width .25s}
 .landing-explore:hover .explore-line{width:48px}
+.motion-ready .landing-visual{opacity:0}
+.motion-ready .landing-visual.is-loaded{animation:landing-image-enter 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes landing-image-enter{from{opacity:0;transform:translateY(calc(var(--image-offset) + 8%))}to{opacity:1;transform:translateY(var(--image-offset))}}
 .motion-ready .landing-visual img{transform:translateY(var(--hero-shift,0px)) scale(1.06);will-change:transform}
 .landing-copy>*{animation:landing-enter .85s cubic-bezier(.2,.7,.2,1) both}
 .landing-copy>:nth-child(2){animation-delay:.08s}.landing-copy>:nth-child(3){animation-delay:.16s}.landing-copy>:nth-child(4){animation-delay:.24s}
@@ -269,6 +272,13 @@ contactForm.addEventListener('submit', function(event) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const sections = document.querySelectorAll('.story-photo,.story-copy,.members .section-top,.member-card,.products .section-top,.product,.contact .about-inner');
   const heroArt = document.querySelector('.landing-visual');
+  const heroImage = heroArt?.querySelector('img');
+  if(heroImage){
+    const revealHero = () => heroArt.classList.add('is-loaded');
+    if(heroImage.complete && heroImage.naturalWidth > 0) revealHero();
+    else heroImage.addEventListener('load',revealHero,{once:true});
+  }
+
   const productArt = document.querySelector('.product-visual');
   const editable = 'input,textarea,select,[contenteditable=true]';
   let px = -100, py = -100, pointerKnown = false, scrollTarget = window.scrollY, scrollFrame = 0;
