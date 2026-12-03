@@ -100,7 +100,7 @@ body>header .top .nav a:is(:hover,:focus-visible){background:var(--red);color:#f
 /* Full-height brand mark, fading toward the copy. */
 .story{position:relative;isolation:isolate;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line)}
 .story-inner{display:flex;align-items:center;min-height:760px;padding-block:var(--section-space)}
-.story-visual{position:absolute;inset:0 36% 0 -12%;z-index:-1;display:flex;align-items:center;justify-content:flex-start;pointer-events:none;-webkit-mask-image:linear-gradient(270deg,transparent 0%,transparent 25%,#000 80%);mask-image:linear-gradient(270deg,transparent 0%,transparent 25%,#000 80%)}
+.story-visual{position:absolute;inset:0 auto 0 calc(50% - min(100%,var(--max)) * .62);width:calc(min(100%,var(--max)) * .76);z-index:-1;display:flex;align-items:center;justify-content:flex-start;pointer-events:none;-webkit-mask-image:linear-gradient(270deg,transparent 0%,transparent 25%,#000 80%);mask-image:linear-gradient(270deg,transparent 0%,transparent 25%,#000 80%)}
 .story-visual img{display:block;width:auto;height:112%;max-width:none;flex:none;object-fit:contain}
 .story-inner .story-copy{width:50%;max-width:600px;margin-left:auto;padding-left:24px}
 .story-copy{min-width:0}
@@ -177,8 +177,8 @@ html.dot-cursor #brand-cursor.visible{opacity:1}
 
 .motion-ready .story-visual.scroll-reveal{opacity:0;transform:translateX(-8%);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .motion-ready .story-visual.scroll-reveal.is-visible{opacity:1;transform:none}
-@media(max-width:1000px) and (min-width:701px){.story-inner .story-copy{width:54%;padding-left:16px}.story-visual{left:-22%;right:32%}}
-@media(max-width:700px){.story-inner{min-height:0;display:block;padding-top:360px;padding-bottom:var(--section-space)}.story-inner .story-copy{width:100%;max-width:none;padding:0}.story-visual{inset:0 12% auto -12%;height:360px;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%)}.story-visual img{height:112%}}
+@media(max-width:1000px) and (min-width:701px){.story-inner .story-copy{width:54%;padding-left:16px}.story-visual{left:-22%;right:32%;width:auto}}
+@media(max-width:700px){.story-inner{min-height:0;display:block;padding-top:360px;padding-bottom:var(--section-space)}.story-inner .story-copy{width:100%;max-width:none;padding:0}.story-visual{inset:0 12% auto -12%;width:auto;height:360px;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%)}.story-visual img{height:112%}}
 @media(prefers-reduced-motion:reduce){.motion-ready .story-visual.scroll-reveal{opacity:1;transform:none;transition:none}}
 @media(prefers-reduced-motion:reduce){.explore-line::before,.explore-line::after{transition:none!important}}
 </style></head>
