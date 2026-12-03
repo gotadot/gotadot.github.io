@@ -82,18 +82,16 @@ body>header.wrap{max-width:none}
 body>header.wrap::before{content:none}
 body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin-inline:auto}
 .editorial-hero{display:block;min-height:0;padding:24px 0 0;border-bottom:1px solid var(--ink)}
-.editorial-kicker,.editorial-bottom{display:flex;justify-content:space-between;gap:24px;align-items:center;font:600 12px/1.5 monospace;letter-spacing:.06em;color:var(--muted)}
+.editorial-kicker{display:flex;justify-content:space-between;gap:24px;align-items:center;font:600 12px/1.5 monospace;letter-spacing:.06em;color:var(--muted)}
 .editorial-kicker>span{min-width:0}
 .editorial-kicker>span:last-child{text-align:right}
 .editorial-heading{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;padding:34px 0 32px}
 .editorial-hero h1{min-width:0;font-size:clamp(64px,8.8vw,126px);font-weight:800;line-height:.95;letter-spacing:-.075em;white-space:nowrap}
 .editorial-hero h1 span,.editorial-hero h1 span:last-child{display:inline;margin:0}
 .editorial-hero .intro{font-size:clamp(18px,1.8vw,24px);line-height:1.4;margin:0 0 3px;color:var(--ink);max-width:30ch;letter-spacing:-.025em}
-.mind-map{--branch-gap:clamp(28px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,min(34vw,40svh,440px)) minmax(0,1fr);gap:var(--branch-gap);align-items:stretch;position:relative;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:24px 0}
+.mind-map{--branch-gap:clamp(28px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,min(34vw,40svh,440px)) minmax(0,1fr);gap:var(--branch-gap);align-items:stretch;position:relative;border-top:1px solid var(--ink);padding:24px 0}
 .map-art{margin:0;position:relative;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .map-art img{display:block;width:100%;height:auto;aspect-ratio:1199/1312;object-fit:contain;background:#f4f4f4}
-.map-art figcaption{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--ink);padding:10px 0 0;font:600 12px/1.5 monospace;letter-spacing:.04em}
-.map-art figcaption span:last-child{color:var(--red)}
 .map-branches{min-width:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:28px;padding-block:12px}
 .map-node{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;padding:18px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);transition:color .2s,border-color .2s}
 .map-left .map-node{padding-right:20px}
@@ -109,11 +107,10 @@ body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin
 .map-right .map-node::before{left:-4px}
 .map-node:is(:hover,:focus-visible){color:var(--red);border-color:var(--red)}
 .map-node:is(:hover,:focus-visible)::after,.map-node:is(:hover,:focus-visible)::before{background:var(--red);border-color:var(--red)}
-.editorial-bottom{padding:15px 0 18px}
 .story{align-items:stretch;gap:clamp(28px,6vw,84px);padding-block:clamp(55px,8vw,110px)}
 .editorial-statement{display:flex;flex-direction:column;justify-content:space-between;gap:32px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:13px 0 16px;min-width:0}
 .editorial-statement .micro{font-family:monospace;letter-spacing:.08em;color:var(--muted)}
-.statement-type{font-size:clamp(56px,9vw,140px);font-weight:800;line-height:.86;letter-spacing:-.075em;overflow-wrap:normal}
+.statement-logo{display:block;width:min(70%,300px);max-width:100%;height:auto;align-self:center;margin-block:auto}
 .story-copy h2,.members .section-top h2,.products .section-top h2{font-weight:800;letter-spacing:-.055em}
 .members{padding-block:clamp(55px,8vw,100px)}
 .member-card{max-width:100%;width:100%;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center;gap:clamp(24px,6vw,88px);border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:22px 0}
@@ -129,9 +126,9 @@ body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin
 .product-copy{padding:24px 0;align-self:center}.product-visual-photo{padding:42px 20px}
 .contact .about-inner{padding-block:clamp(50px,7vw,90px)}
 @media(max-width:1000px){.editorial-heading{grid-template-columns:1fr;gap:18px;padding-block:28px}.editorial-hero h1{font-size:clamp(64px,10vw,100px)}.editorial-hero .intro{max-width:42ch;font-size:20px}.mind-map{--branch-gap:28px}.map-node strong{font-size:clamp(23px,3vw,30px)}}
-@media(max-width:800px){.editorial-kicker,.editorial-bottom{font-size:11px;letter-spacing:.02em}.editorial-kicker{align-items:start;gap:20px}.editorial-kicker>span:first-child{max-width:29ch}.editorial-kicker>span:last-child{max-width:19ch}.editorial-heading{padding:26px 0;gap:18px}.editorial-hero h1{font-size:clamp(56px,12vw,90px)}.editorial-hero .intro{font-size:18px;max-width:36ch}.mind-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:20px 0}.map-art{grid-column:1/-1;grid-row:1;width:min(100%,280px);justify-self:center}.map-branches{gap:18px;padding:0;justify-content:start}.map-node::after,.map-node::before{display:none}.map-left .map-node,.map-right .map-node{padding:14px 0;gap:8px}.map-node strong{font-size:clamp(24px,4vw,32px)}.map-node .micro{font-size:11px}.map-node small{font-size:14px}.map-art figcaption{font-size:11px}.editorial-bottom{flex-wrap:wrap;gap:8px 20px}}
-@media(max-width:650px){.story,.member-card,.product{grid-template-columns:1fr}.editorial-statement{min-height:190px}.statement-type{font-size:clamp(60px,17vw,100px)}.member-portrait{max-width:340px}.member-info{padding:6px 0 12px}.member-info h3{font-size:clamp(44px,14vw,80px)}.product-copy{padding:5px 0 12px}.product-visual-photo{min-height:0;padding:42px 15px}}
-@media(max-width:430px){.editorial-hero{padding-top:20px}.editorial-hero h1{font-size:clamp(48px,13vw,56px)}.editorial-heading{gap:16px}.map-art{width:min(100%,240px)}.mind-map{gap:20px}.map-node strong{font-size:26px}.editorial-bottom>span:last-child{margin-left:auto}.nav a{font-size:12px}}
+@media(max-width:800px){.editorial-kicker{font-size:11px;letter-spacing:.02em}.editorial-kicker{align-items:start;gap:20px}.editorial-kicker>span:first-child{max-width:29ch}.editorial-kicker>span:last-child{max-width:19ch}.editorial-heading{padding:26px 0;gap:18px}.editorial-hero h1{font-size:clamp(56px,12vw,90px)}.editorial-hero .intro{font-size:18px;max-width:36ch}.mind-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:20px 0}.map-art{grid-column:1/-1;grid-row:1;width:min(100%,280px);justify-self:center}.map-branches{gap:18px;padding:0;justify-content:start}.map-node::after,.map-node::before{display:none}.map-left .map-node,.map-right .map-node{padding:14px 0;gap:8px}.map-node strong{font-size:clamp(24px,4vw,32px)}.map-node .micro{font-size:11px}.map-node small{font-size:14px}}
+@media(max-width:650px){.story,.member-card,.product{grid-template-columns:1fr}.editorial-statement{min-height:190px}.member-portrait{max-width:340px}.member-info{padding:6px 0 12px}.member-info h3{font-size:clamp(44px,14vw,80px)}.product-copy{padding:5px 0 12px}.product-visual-photo{min-height:0;padding:42px 15px}}
+@media(max-width:430px){.editorial-hero{padding-top:20px}.editorial-hero h1{font-size:clamp(48px,13vw,56px)}.editorial-heading{gap:16px}.map-art{width:min(100%,240px)}.mind-map{gap:20px}.map-node strong{font-size:26px}.nav a{font-size:12px}}
 @media(max-width:360px){.nav{gap:8px}.editorial-kicker{flex-wrap:wrap;gap:6px}.editorial-kicker>span{max-width:none!important}.editorial-kicker>span:last-child{text-align:left}.map-node strong{font-size:24px}.map-node .micro{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.map-node,.map-node::before,.map-node::after{transition:none}}
 </style></head>
@@ -157,16 +154,14 @@ body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin
     </div>
     <figure class="map-art">
       <img src="/assets/gotadot-about-statue.jpg" alt="Black classical sculpture making an OK gesture while holding a luminous red sphere" width="1199" height="1312" fetchpriority="high" decoding="async">
-      <figcaption class="micro"><span>THE OK GESTURE</span><span>OK.</span></figcaption>
     </figure>
     <div class="map-branches map-right">
       <a class="map-node" href="#products"><span class="micro">03 / Experiments</span><strong>Products</strong><small>What we make.</small></a>
       <a class="map-node" href="#contact"><span class="micro">04 / Dialogue</span><strong>Contact</strong><small>Start a conversation.</small></a>
     </div>
   </div>
-  <div class="editorial-bottom micro"><span>DESIGN × TECHNOLOGY</span><span>CHOOSE A CONNECTION</span></div>
 </section><section class="story" id="about" aria-labelledby="about-title">
-  <div class="editorial-statement"><p class="micro">01 / Studio manifesto</p><p class="statement-type">What if<span class="red">?</span></p><p class="micro statement-foot">QUESTION THE FAMILIAR. / EXPERIMENT WITH THE POSSIBLE.</p></div>
+  <div class="editorial-statement"><p class="micro">01 / Studio manifesto</p><img class="statement-logo" src="/gotadot-mark.svg" alt="Got A dot logo" width="113" height="122" loading="lazy" decoding="async"><p class="micro statement-foot">QUESTION THE FAMILIAR. / EXPERIMENT WITH THE POSSIBLE.</p></div>
   <div class="story-copy">
     <p class="micro muted"><span class="red">01</span> / Who we are</p>
     <h2 id="about-title">What is<br>Got A dot?</h2>
