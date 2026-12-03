@@ -42,9 +42,9 @@
 
 
 /* V5 — Sticky navigation, smooth scrolling and contextual pointer */
-html{scroll-padding-top:calc(var(--header-height,82px) + 14px)}
-body>header.wrap{position:sticky;top:0;z-index:100;background:var(--paper);isolation:isolate}
-body>header.wrap::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);background:var(--paper);z-index:-1;pointer-events:none}
+html{scroll-padding-top:calc(var(--header-height,76px) + 40px)}
+
+
 html.motion-ready{scroll-behavior:auto}
 #brand-cursor{position:fixed;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--red);pointer-events:none;z-index:9999;opacity:0;transform:translate3d(-100px,-100px,0);transition:background-color .12s,width .15s,height .15s;will-change:transform}
 #brand-cursor.on-red{background:#111}
@@ -76,37 +76,6 @@ html.dot-cursor #brand-cursor.visible{opacity:1}
 @media(hover:hover) and (pointer:fine){.member-portrait:hover .member-photo{transform:scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.member-portrait .member-photo{transition:none}.member-portrait:hover .member-photo{transform:none}}
 
-/* Issue 001 — Experimental editorial / Mind map and OK gesture */
-/* Keep the header background within the viewport, including its scrollbar. */
-body>header.wrap{max-width:none}
-body>header.wrap::before{content:none}
-body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin-inline:auto}
-.editorial-hero{display:block;min-height:0;padding:24px 0 0;border-bottom:1px solid var(--ink)}
-.editorial-kicker{display:flex;justify-content:space-between;gap:24px;align-items:center;font:600 12px/1.5 monospace;letter-spacing:.06em;color:var(--muted)}
-.editorial-kicker>span{min-width:0}
-.editorial-kicker>span:last-child{text-align:right}
-.editorial-heading{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;padding:34px 0 32px}
-.editorial-hero h1{min-width:0;font-size:clamp(64px,8.8vw,126px);font-weight:800;line-height:.95;letter-spacing:-.075em;white-space:nowrap}
-.editorial-hero h1 span,.editorial-hero h1 span:last-child{display:inline;margin:0}
-.editorial-hero .intro{font-size:clamp(18px,1.8vw,24px);line-height:1.4;margin:0 0 3px;color:var(--ink);max-width:30ch;letter-spacing:-.025em}
-.mind-map{--branch-gap:clamp(28px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,min(34vw,40svh,440px)) minmax(0,1fr);gap:var(--branch-gap);align-items:stretch;position:relative;border-top:1px solid var(--ink);padding:24px 0}
-.map-art{margin:0;position:relative;min-width:0;display:flex;flex-direction:column;justify-content:center}
-.map-art img{display:block;width:100%;height:auto;aspect-ratio:1199/1312;object-fit:contain;background:#f4f4f4}
-.map-branches{min-width:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:28px;padding-block:12px}
-.map-node{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;padding:18px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);transition:color .2s,border-color .2s}
-.map-left .map-node{padding-right:20px}
-.map-right .map-node{padding-left:20px}
-.map-node .micro{font:600 12px/1.5 monospace;letter-spacing:.05em;color:var(--muted)}
-.map-node strong{font-size:clamp(24px,2.9vw,42px);line-height:1.08;letter-spacing:-.05em;font-weight:750}
-.map-node small{font-size:14px;color:var(--muted);line-height:1.5}
-.map-node::after{content:"";position:absolute;top:50%;width:var(--branch-gap);height:1px;background:var(--ink);transition:background .2s;pointer-events:none}
-.map-left .map-node::after{left:100%}
-.map-right .map-node::after{right:100%}
-.map-node::before{content:"";position:absolute;top:calc(50% - 3px);width:7px;height:7px;border:1px solid var(--ink);border-radius:50%;background:var(--paper);z-index:2;transition:background .2s,border-color .2s}
-.map-left .map-node::before{right:-4px}
-.map-right .map-node::before{left:-4px}
-.map-node:is(:hover,:focus-visible){color:var(--red);border-color:var(--red)}
-.map-node:is(:hover,:focus-visible)::after,.map-node:is(:hover,:focus-visible)::before{background:var(--red);border-color:var(--red)}
 .story{align-items:stretch;gap:clamp(28px,6vw,84px);padding-block:clamp(55px,8vw,110px)}
 .editorial-statement{display:flex;flex-direction:column;justify-content:space-between;gap:32px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:13px 0 16px;min-width:0}
 .editorial-statement .micro{font-family:monospace;letter-spacing:.08em;color:var(--muted)}
@@ -125,12 +94,49 @@ body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin
 .product{border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);padding:22px 0}
 .product-copy{padding:24px 0;align-self:center}.product-visual-photo{padding:42px 20px}
 .contact .about-inner{padding-block:clamp(50px,7vw,90px)}
-@media(max-width:1000px){.editorial-heading{grid-template-columns:1fr;gap:18px;padding-block:28px}.editorial-hero h1{font-size:clamp(64px,10vw,100px)}.editorial-hero .intro{max-width:42ch;font-size:20px}.mind-map{--branch-gap:28px}.map-node strong{font-size:clamp(23px,3vw,30px)}}
-@media(max-width:800px){.editorial-kicker{font-size:11px;letter-spacing:.02em}.editorial-kicker{align-items:start;gap:20px}.editorial-kicker>span:first-child{max-width:29ch}.editorial-kicker>span:last-child{max-width:19ch}.editorial-heading{padding:26px 0;gap:18px}.editorial-hero h1{font-size:clamp(56px,12vw,90px)}.editorial-hero .intro{font-size:18px;max-width:36ch}.mind-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:20px 0}.map-art{grid-column:1/-1;grid-row:1;width:min(100%,280px);justify-self:center}.map-branches{gap:18px;padding:0;justify-content:start}.map-node::after,.map-node::before{display:none}.map-left .map-node,.map-right .map-node{padding:14px 0;gap:8px}.map-node strong{font-size:clamp(24px,4vw,32px)}.map-node .micro{font-size:11px}.map-node small{font-size:14px}}
 @media(max-width:650px){.story,.member-card,.product{grid-template-columns:1fr}.editorial-statement{min-height:190px}.member-portrait{max-width:340px}.member-info{padding:6px 0 12px}.member-info h3{font-size:clamp(44px,14vw,80px)}.product-copy{padding:5px 0 12px}.product-visual-photo{min-height:0;padding:42px 15px}}
-@media(max-width:430px){.editorial-hero{padding-top:20px}.editorial-hero h1{font-size:clamp(48px,13vw,56px)}.editorial-heading{gap:16px}.map-art{width:min(100%,240px)}.mind-map{gap:20px}.map-node strong{font-size:26px}.nav a{font-size:12px}}
-@media(max-width:360px){.nav{gap:8px}.editorial-kicker{flex-wrap:wrap;gap:6px}.editorial-kicker>span{max-width:none!important}.editorial-kicker>span:last-child{text-align:left}.map-node strong{font-size:24px}.map-node .micro{font-size:10px}}
-@media(prefers-reduced-motion:reduce){.map-node,.map-node::before,.map-node::after{transition:none}}
+
+/* Immersive landing and floating glass navigation. */
+body>header.wrap{position:fixed;z-index:100;top:20px;left:50%;transform:translateX(-50%);width:calc(100% - 48px);max-width:1120px;margin:0;padding:10px 18px;border:1px solid #ffffffb3;border-radius:24px;background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%);box-shadow:0 8px 36px #1111110d, inset 0 1px 0 #ffffffb3}
+body>header.wrap::before{content:none}
+body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24px;padding:0;margin:0;flex-wrap:nowrap}
+.top .brand{font-size:20px;gap:10px;white-space:nowrap}
+.top .brand svg{width:30px;height:34px}
+.top .nav{gap:4px;font-size:14px;font-weight:500;width:auto;padding:0}
+.top .nav a,.top .nav a:last-child{display:flex;align-items:center;justify-content:center;border:0;border-radius:14px;padding:12px 16px;min-height:44px;transition:background .2s,color .2s}
+.top .nav a:hover,.top .nav a:focus-visible{background:#ffffffa6;color:var(--red)}
+.menu-toggle{display:none;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid #1112;border-radius:13px;background:#ffffff66;color:var(--ink);font-size:14px;cursor:pointer}
+.menu-icon{position:relative;width:16px;height:14px}
+.menu-icon::before,.menu-icon::after{content:"";position:absolute;left:0;width:16px;height:1px;background:currentColor;transition:transform .2s,top .2s}
+.menu-icon::before{top:4px}.menu-icon::after{top:10px}
+.is-menu-open .menu-icon::before{top:7px;transform:rotate(45deg)}
+.is-menu-open .menu-icon::after{top:7px;transform:rotate(-45deg)}
+.landing{position:relative;isolation:isolate;overflow:hidden;min-height:760px;min-height:max(760px,100svh);background:#f5f5f3}
+.landing-visual{position:absolute;inset:0 0 0 36%;z-index:-2;overflow:hidden}
+.landing-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.04)}
+.landing::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#f5f5f3 0%,#f5f5f3 27%,#f5f5f3e0 35%,#f5f5f350 49%,#f5f5f300 64%),linear-gradient(0deg,#f5f5f3 0%,#f5f5f300 20%)}
+.landing-inner{max-width:var(--max);margin-inline:auto;min-height:inherit;display:flex;align-items:center;padding:150px clamp(24px,5.5vw,86px) 90px}
+.landing-copy{width:58%;max-width:720px;position:relative}
+.landing-label{font-size:14px;font-weight:500;letter-spacing:.035em;line-height:1.5;color:#555;margin-bottom:36px}
+.landing h1{font-size:clamp(112px,15.5vw,224px);font-weight:500;line-height:.83;letter-spacing:-.085em;margin:0 0 28px -.055em}
+.landing h1>span{display:block}
+.landing h1>span+span{margin-top:.06em}
+.landing-period{color:var(--red)}
+.landing-description{font-size:clamp(18px,1.65vw,23px);line-height:1.5;letter-spacing:-.02em;max-width:28ch;color:#414141;margin-top:30px}
+.landing-explore{display:inline-flex;align-items:center;gap:20px;font-size:14px;font-weight:600;line-height:1.5;min-height:48px;margin-top:30px;border-bottom:1px solid #1113;transition:color .2s,border-color .2s}
+.landing-explore:hover{color:var(--red);border-color:var(--red)}
+.explore-line{width:34px;height:1px;background:currentColor;transition:width .25s}
+.landing-explore:hover .explore-line{width:48px}
+.motion-ready .landing-visual img{transform:translateY(var(--hero-shift,0px)) scale(1.06);will-change:transform}
+.landing-copy>*{animation:landing-enter .85s cubic-bezier(.2,.7,.2,1) both}
+.landing-copy>:nth-child(2){animation-delay:.08s}.landing-copy>:nth-child(3){animation-delay:.16s}.landing-copy>:nth-child(4){animation-delay:.24s}
+@keyframes landing-enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){body>header.wrap{background:rgba(255,255,255,.94)}}
+@media(min-width:1500px){.landing-visual{left:40%}}
+@media(max-width:1000px) and (min-width:651px){.landing{min-height:max(720px,100svh)}.landing-visual{left:30%}.landing-copy{width:66%}.landing h1{font-size:clamp(112px,17vw,170px)}.landing-description{max-width:25ch}.top .nav a,.top .nav a:last-child{padding-inline:12px}.landing::after{background:linear-gradient(90deg,#f5f5f3 0%,#f5f5f3f0 24%,#f5f5f380 44%,#f5f5f300 70%),linear-gradient(0deg,#f5f5f3,#f5f5f300 20%)}}
+@media(max-width:650px){html{scroll-padding-top:calc(var(--header-height,66px) + 28px)}body>header.wrap{top:12px;width:calc(100% - 24px);padding:8px 12px;border-radius:20px}.top .brand{font-size:17px}.top .brand svg{width:27px;height:30px}body>header.wrap .top{min-height:44px;gap:6px 12px;flex-wrap:wrap;justify-content:space-between}.menu-toggle{display:inline-flex}.top .nav{display:none;width:100%;grid-template-columns:1fr 1fr;gap:6px;padding:8px 0 2px}.is-menu-open .top .nav{display:grid}.top .nav a,.top .nav a:last-child{padding:12px;background:#ffffff40;justify-content:flex-start}.landing{min-height:max(800px,100svh)}.landing-visual{inset:0 0 auto;height:64%}.landing-visual img{object-position:50% 26%}.landing::after{background:linear-gradient(0deg,#f5f5f3 0%,#f5f5f3 34%,#f5f5f3e8 43%,#f5f5f340 60%,#f5f5f300 74%)}.landing-inner{align-items:flex-end;padding:clamp(360px,51svh,460px) 24px 40px}.landing-copy{width:100%;max-width:none}.landing-label{font-size:14px;margin-bottom:23px}.landing h1{font-size:clamp(88px,22vw,130px);line-height:.84;margin-bottom:22px}.landing-description{font-size:18px;max-width:29ch;margin-top:22px}.landing-explore{margin-top:18px}}
+@media(max-width:360px){.landing-inner{padding-inline:20px}.landing h1{font-size:84px}.top .brand{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.landing-copy>*{animation:none}.motion-ready .landing-visual img{transform:none}.menu-icon::before,.menu-icon::after,.landing-explore,.explore-line{transition:none}}
 </style></head>
 <body id="top"><header class="wrap"><div class="top"><a href="#top" class="brand" aria-label="Got A dot home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 122" role="img" aria-label="Got A dot logo">
   <g fill="currentColor">
@@ -140,27 +146,18 @@ body>header.wrap .top{max-width:calc(var(--max) - clamp(48px,11vw,172px));margin
   </g>
   <circle cx="67.1" cy="69" r="6.25" fill="#cf171b"/>
 </svg>
-<span>Got A dot</span></a><nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#members">Members</a><a href="#products">Products</a><a href="#contact">Contact</a></nav></div></header>
-<main><div class="wrap"><section class="hero editorial-hero" aria-labelledby="hero-title">
-  <div class="editorial-kicker micro"><span>GOT A DOT / INDEPENDENT EXPERIMENTAL STUDIO</span><span>ISSUE 001 — THE CONNECTIONS</span></div>
-  <div class="editorial-heading">
-    <h1 id="hero-title">Got A dot<span class="red">.</span></h1>
-    <p class="intro">A studio dedicated to making things you probably don’t need.</p>
-  </div>
-  <div class="mind-map" aria-label="Explore the studio through its four connected sections">
-    <div class="map-branches map-left">
-      <a class="map-node" href="#about"><span class="micro">01 / Philosophy</span><strong>About</strong><small>Why we build.</small></a>
-      <a class="map-node" href="#members"><span class="micro">02 / People</span><strong>Members</strong><small>Who's behind it.</small></a>
-    </div>
-    <figure class="map-art">
-      <img src="/assets/gotadot-about-statue.jpg" alt="Black classical sculpture making an OK gesture while holding a luminous red sphere" width="1199" height="1312" fetchpriority="high" decoding="async">
-    </figure>
-    <div class="map-branches map-right">
-      <a class="map-node" href="#products"><span class="micro">03 / Experiments</span><strong>Products</strong><small>What we make.</small></a>
-      <a class="map-node" href="#contact"><span class="micro">04 / Dialogue</span><strong>Contact</strong><small>Start a conversation.</small></a>
+<span>Got A dot</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span>Menu</span><span class="menu-icon" aria-hidden="true"></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#members">Members</a><a href="#products">Products</a><a href="#contact">Contact</a></nav></div></header>
+<main><section class="landing" aria-labelledby="hero-title">
+  <div class="landing-visual" aria-hidden="true"><img src="/assets/gotadot-about-statue.jpg" alt="" width="1199" height="1312" fetchpriority="high" decoding="async"></div>
+  <div class="landing-inner">
+    <div class="landing-copy">
+      <p class="landing-label">Independent experimental studio</p>
+      <h1 id="hero-title"><span>Got A</span><span>dot<span class="landing-period">.</span></span></h1>
+      <p class="landing-description">A studio dedicated to making things you probably don’t need.</p>
+      <a class="landing-explore" href="#about">Explore the studio<span class="explore-line" aria-hidden="true"></span></a>
     </div>
   </div>
-</section><section class="story" id="about" aria-labelledby="about-title">
+</section><div class="wrap"><section class="story" id="about" aria-labelledby="about-title">
   <div class="editorial-statement"><p class="micro">01 / Studio manifesto</p><img class="statement-logo" src="/gotadot-mark.svg" alt="Got A dot logo" width="113" height="122" loading="lazy" decoding="async"><p class="micro statement-foot">QUESTION THE FAMILIAR. / EXPERIMENT WITH THE POSSIBLE.</p></div>
   <div class="story-copy">
     <p class="micro muted"><span class="red">01</span> / Who we are</p>
@@ -259,10 +256,19 @@ contactForm.addEventListener('submit', function(event) {
   const root = document.documentElement;
   const header = document.querySelector('body > header');
   const cursor = document.getElementById('brand-cursor');
+  const menuToggle = document.querySelector('.menu-toggle');
+  const mainNavigation = document.getElementById('main-navigation');
+  const mobileMenu = matchMedia('(max-width:650px)');
+  function closeMenu(){header.classList.remove('is-menu-open');menuToggle.setAttribute('aria-expanded','false');updateHeader();}
+  menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';header.classList.toggle('is-menu-open',open);menuToggle.setAttribute('aria-expanded',String(open));});
+  mainNavigation.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){closeMenu();menuToggle.focus();}});
+  mobileMenu.addEventListener('change',closeMenu);
+
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const sections = document.querySelectorAll('.story-photo,.story-copy,.members .section-top,.member-card,.products .section-top,.product,.contact .about-inner');
-  const heroArt = document.querySelector('.hero-art');
+  const heroArt = document.querySelector('.landing-visual');
   const productArt = document.querySelector('.product-visual');
   const editable = 'input,textarea,select,[contenteditable=true]';
   let px = -100, py = -100, pointerKnown = false, scrollTarget = window.scrollY, scrollFrame = 0;
