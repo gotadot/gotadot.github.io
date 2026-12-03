@@ -128,8 +128,9 @@ body>header .top .nav a:is(:hover,:focus-visible){background:var(--red);color:#f
 .product-copy .detail{font-size:16px;line-height:1.75;color:var(--muted);max-width:42ch;margin:20px 0 30px}
 .status{font-size:14px;color:var(--muted);margin-top:16px}
 .product-visual{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;aspect-ratio:4/3;padding:0;overflow:hidden;border-radius:22px;background:#e7e7e3}
-.product-mockup{display:block;width:100%;height:auto;object-fit:contain}
+.product-mockup{display:block;width:100%;height:auto;object-fit:contain;scale:1;transition:scale .55s cubic-bezier(.2,.7,.2,1)}
 .motion-ready .product-mockup{transform:translateY(var(--product-shift,0px)) scale(1.06);will-change:transform}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.product-visual:hover .product-mockup{scale:1.05}}
 .contact{--muted:#ffe4e4;background:var(--red);color:#fff}
 .about-inner{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,6vw,88px);padding-block:var(--section-space)}
 .contact-side>.micro{color:var(--muted)}
