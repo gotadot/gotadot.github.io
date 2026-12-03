@@ -87,13 +87,13 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 @media(prefers-reduced-motion:reduce){.landing-copy>*{animation:none}.motion-ready .landing-visual img{transform:none}.menu-icon::before,.menu-icon::after,.landing-explore,.explore-line{transition:none}}
 
 /* One visual system for the studio, people, product and contact sections. */
-.story,.members,.products{padding-block:var(--section-space);border-bottom:1px solid var(--line)}
-.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,100px);align-items:center}
-.editorial-statement{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-width:0;min-height:440px;aspect-ratio:1;padding:32px;border:1px solid #ffffffb3;border-radius:var(--radius);background:var(--soft)}
-.editorial-statement>.micro{color:var(--muted)}
-.statement-logo{display:block;width:58%;max-width:260px;height:auto;align-self:center;margin-block:auto}
-.statement-foot{max-width:30ch;font-size:15px;letter-spacing:0;line-height:1.6}
-.statement-foot span{display:block}
+.members,.products{padding-block:var(--section-space);border-bottom:1px solid var(--line)}
+/* Full-height brand mark, fading toward the copy. */
+.story{position:relative;isolation:isolate;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line)}
+.story-inner{display:flex;align-items:center;min-height:760px;padding-block:var(--section-space)}
+.story-visual{position:absolute;inset:0 -12% 0 36%;z-index:-1;display:flex;align-items:center;justify-content:flex-end;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 25%,#000 80%);mask-image:linear-gradient(90deg,transparent 0%,transparent 25%,#000 80%)}
+.story-visual img{display:block;width:auto;height:112%;max-width:none;flex:none;object-fit:contain}
+.story-inner .story-copy{width:50%;max-width:600px;padding-right:24px}
 .story-copy{min-width:0}
 .story-copy h2,.section-top h2,.contact h2{font-size:clamp(44px,5.7vw,82px);line-height:1.02;letter-spacing:-.065em;font-weight:500}
 .story-copy h2{margin-top:22px}
@@ -146,9 +146,9 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 .footer-copy,.toplink{font-size:14px;color:var(--muted)}
 .toplink{display:inline-flex;align-items:center;min-height:44px}.toplink:hover{color:var(--red)}
 @media(hover:hover) and (pointer:fine){.member-portrait:hover .member-photo{transform:scale(1.08)}}
-@media(max-width:1000px){.story{gap:40px}.editorial-statement{min-height:380px;padding:28px}.member-info{padding-right:8px}.product-copy{padding:12px}.product{gap:24px}.about-inner{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:32px}.contact h2{font-size:clamp(40px,5vw,50px)}.form-row{grid-template-columns:1fr}.contact-form{padding:28px}}
-@media(max-width:700px){:root{--radius:26px;--section-space:72px}.story{grid-template-columns:1fr;gap:40px}.editorial-statement{min-height:340px;aspect-ratio:1.1;max-width:500px;width:100%;justify-self:center;padding:28px}.statement-logo{width:50%;max-width:220px}.story-copy h2,.section-top h2{font-size:clamp(42px,9vw,60px)}.story-copy h2{margin-top:18px}.section-top{margin-bottom:28px}.member-card,.product{grid-template-columns:1fr;gap:24px;padding:16px}.member-portrait{max-width:none;aspect-ratio:4/5;border-radius:18px}.member-info{padding:8px 12px 18px;gap:14px}.member-info h3{font-size:clamp(54px,13vw,82px)}.member-info .role{font-size:18px}.product-copy{padding:16px 12px 12px}.product-visual{grid-row:1;border-radius:18px}.product-copy .detail{margin-bottom:26px}.about-inner{grid-template-columns:1fr;gap:38px}.contact-side p{max-width:30ch;margin-top:18px}.contact h2{font-size:clamp(38px,8.5vw,56px)}.contact-form{padding:24px;border-radius:26px}.footer{flex-wrap:wrap;gap:12px 24px;min-height:112px}.footer-copy{order:3;flex-basis:100%}.footer .toplink{margin-left:auto}}
-@media(max-width:360px){.wrap{padding-inline:20px}.editorial-statement{padding:24px}.contact-form{padding:20px}.contact h2{font-size:36px}.button{font-size:14px;padding-inline:22px}}
+@media(max-width:1000px){.member-info{padding-right:8px}.product-copy{padding:12px}.product{gap:24px}.about-inner{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:32px}.contact h2{font-size:clamp(40px,5vw,50px)}.form-row{grid-template-columns:1fr}.contact-form{padding:28px}}
+@media(max-width:700px){:root{--radius:26px;--section-space:72px}.story-copy h2,.section-top h2{font-size:clamp(42px,9vw,60px)}.story-copy h2{margin-top:18px}.section-top{margin-bottom:28px}.member-card,.product{grid-template-columns:1fr;gap:24px;padding:16px}.member-portrait{max-width:none;aspect-ratio:4/5;border-radius:18px}.member-info{padding:8px 12px 18px;gap:14px}.member-info h3{font-size:clamp(54px,13vw,82px)}.member-info .role{font-size:18px}.product-copy{padding:16px 12px 12px}.product-visual{grid-row:1;border-radius:18px}.product-copy .detail{margin-bottom:26px}.about-inner{grid-template-columns:1fr;gap:38px}.contact-side p{max-width:30ch;margin-top:18px}.contact h2{font-size:clamp(38px,8.5vw,56px)}.contact-form{padding:24px;border-radius:26px}.footer{flex-wrap:wrap;gap:12px 24px;min-height:112px}.footer-copy{order:3;flex-basis:100%}.footer .toplink{margin-left:auto}}
+@media(max-width:360px){.wrap{padding-inline:20px}.contact-form{padding:20px}.contact h2{font-size:36px}.button{font-size:14px;padding-inline:22px}}
 
 /* Shared motion and pointer behavior. */
 html.motion-ready{scroll-behavior:auto}
@@ -162,6 +162,12 @@ html.dot-cursor #brand-cursor.visible{opacity:1}
 .motion-ready .scroll-reveal.is-visible,.motion-ready .scroll-reveal:focus-within{opacity:1;transform:none}
 @media(pointer:coarse),(hover:none){#brand-cursor{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-ready .scroll-reveal{opacity:1;transform:none}.member-photo,.text-link,.text-link::after,.button,.contact-email,.contact-form input,.contact-form textarea{transition:none}.member-portrait:hover .member-photo,.motion-ready .product-mockup{transform:none}}
+
+.motion-ready .story-visual.scroll-reveal{opacity:0;transform:translateX(8%);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.motion-ready .story-visual.scroll-reveal.is-visible{opacity:1;transform:none}
+@media(max-width:1000px) and (min-width:701px){.story-inner .story-copy{width:54%;padding-right:16px}.story-visual{left:32%;right:-22%}}
+@media(max-width:700px){.story-inner{min-height:0;display:block;padding-top:360px;padding-bottom:var(--section-space)}.story-inner .story-copy{width:100%;max-width:none;padding:0}.story-visual{inset:0 -12% auto 12%;height:360px;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 40%,transparent 100%)}.story-visual img{height:112%}}
+@media(prefers-reduced-motion:reduce){.motion-ready .story-visual.scroll-reveal{opacity:1;transform:none;transition:none}}
 </style></head>
 <body id="top"><header class="wrap"><div class="top"><a href="#top" class="brand" aria-label="Got A dot home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 122" role="img" aria-label="Got A dot logo">
   <g fill="currentColor">
@@ -182,17 +188,17 @@ html.dot-cursor #brand-cursor.visible{opacity:1}
       <a class="landing-explore" href="#about">Explore the studio<span class="explore-line" aria-hidden="true"></span></a>
     </div>
   </div>
-</section><div class="wrap"><section class="story" id="about" aria-labelledby="about-title">
-  <div class="editorial-statement"><p class="micro">The studio</p><img class="statement-logo" src="/gotadot-mark.svg" alt="Got A dot logo" width="113" height="122" loading="lazy" decoding="async"><p class="micro statement-foot"><span>Question the familiar.</span><span>Experiment with the possible.</span></p></div>
-  <div class="story-copy">
+</section><section class="story" id="about" aria-labelledby="about-title">
+  <div class="story-visual" aria-hidden="true"><img src="/gotadot-mark.svg" alt="" width="113" height="122" loading="lazy" decoding="async"></div>
+  <div class="wrap story-inner"><div class="story-copy">
     <p class="micro muted">About the studio</p>
     <h2 id="about-title">What is<br>Got A dot?</h2>
     <p class="story-lead">We question what already exists.</p>
     <p>Got A dot is an experimental studio exploring the intersection of design and technology. We start with everyday problems, question familiar ways of doing things, and turn ideas into tools that are useful in real life.</p>
     <p>Our approach is simple: build with intention, stay curious, and give people more control over the way they live, work, and grow.</p>
     <a class="text-link" href="#products">See what we build</a>
-  </div>
-</section><section class="members" id="members" aria-labelledby="members-title">
+  </div></div>
+</section><div class="wrap"><section class="members" id="members" aria-labelledby="members-title">
   <div class="section-top"><div><p class="micro muted">Members</p><h2 id="members-title">Meet the team.</h2></div></div>
   <article class="member-card">
     <div class="member-portrait"><img class="member-photo" src="/assets/gotadot-founder.jpg" alt="QUION, founder of Got A dot" width="1100" height="1375" loading="lazy" decoding="async"></div>
@@ -292,7 +298,7 @@ contactForm.addEventListener('submit', function(event) {
 
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const sections = document.querySelectorAll('.editorial-statement,.story-copy,.section-top,.member-card,.product,.contact .about-inner');
+  const sections = document.querySelectorAll('.story-visual,.story-copy,.section-top,.member-card,.product,.contact .about-inner');
   const heroArt = document.querySelector('.landing-visual');
   const heroImage = heroArt?.querySelector('img');
   if(heroImage){
