@@ -14,7 +14,11 @@
 <meta property="og:title" content="Got A dot — Experimental Studio">
 <meta property="og:description" content="A studio dedicated to making things you probably don’t need.">
 <meta property="og:url" content="https://gotadot.github.io/">
-<meta property="og:image" content="https://gotadot.github.io/assets/doforia-desktop-mockup.jpg">
+<meta property="og:image" content="https://gotadot.github.io/assets/gotadot-about-statue.jpg">
+<meta property="og:image:width" content="1199">
+<meta property="og:image:height" content="1312">
+<meta property="og:image:alt" content="Got A dot sculpture holding a glowing red sphere">
+<meta name="twitter:image" content="https://gotadot.github.io/assets/gotadot-about-statue.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Got A dot","url":"https://gotadot.github.io/","logo":"https://gotadot.github.io/gotadot-mark.svg"}</script>
 <script>(()=>{const legacyIds=["preview","demo-tasks","progress-ring","task-percent","task-count","timer-display","timer-toggle","timer-reset","features","features-title","ownership","ownership-title","shared-workspace","shared-workspace-title","system","system-title","connected-actions","focus-automation","roadmap-title","platforms","platform-title","download","download-heading","demo-download-link","pricing","pricing-heading","free-release-conditions"];if(legacyIds.includes(location.hash.slice(1)))location.replace("https://doforia.github.io/"+location.search+location.hash);})();</script>
@@ -58,7 +62,7 @@ body>header .top .nav a:is(:hover,:focus-visible){background:var(--red);color:#f
 .is-menu-open .menu-icon::before{top:7px;transform:rotate(45deg)}
 .is-menu-open .menu-icon::after{top:7px;transform:rotate(-45deg)}
 .landing{position:relative;isolation:isolate;overflow:hidden;min-height:760px;min-height:max(760px,100svh);background:#f5f5f3}
-.landing-visual{position:absolute;inset:0 0 0 36%;z-index:-2;overflow:hidden;--image-offset:10%;transform:translateY(var(--image-offset))}
+.landing-visual{position:absolute;inset:0 0 0 36%;z-index:-2;overflow:hidden;--image-offset:10%;--image-x:15%;transform:translate(var(--image-x),var(--image-offset));-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 20%);mask-image:linear-gradient(90deg,transparent 0%,#000 20%)}
 .landing-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.04)}
 .landing::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#f5f5f3 0%,#f5f5f3 27%,#f5f5f3e0 35%,#f5f5f350 49%,#f5f5f300 64%),linear-gradient(0deg,#f5f5f3 0%,#f5f5f300 20%)}
 .landing-inner{max-width:var(--max);margin-inline:auto;min-height:inherit;display:flex;align-items:center;padding:150px clamp(24px,5.5vw,86px) 90px}
@@ -79,7 +83,7 @@ body>header .top .nav a:is(:hover,:focus-visible){background:var(--red);color:#f
 :is(.landing-explore,.text-link):is(:hover,:focus-visible) .explore-line::after{transform:translate(-50%,-50%) scale(1);transition-delay:.18s}
 .motion-ready .landing-visual{opacity:0}
 .motion-ready .landing-visual.is-loaded{animation:landing-image-enter 1.2s cubic-bezier(.2,.7,.2,1) both}
-@keyframes landing-image-enter{from{opacity:0;transform:translateY(calc(var(--image-offset) + 8%))}to{opacity:1;transform:translateY(var(--image-offset))}}
+@keyframes landing-image-enter{from{opacity:0;transform:translate(var(--image-x),calc(var(--image-offset) + 8%))}to{opacity:1;transform:translate(var(--image-x),var(--image-offset))}}
 .motion-ready .landing-visual img{transform:translateY(var(--hero-shift,0px)) scale(1.06);will-change:transform}
 .landing-copy>*{animation:landing-enter .85s cubic-bezier(.2,.7,.2,1) both}
 .landing-copy>:nth-child(2){animation-delay:.08s}.landing-copy>:nth-child(3){animation-delay:.16s}.landing-copy>:nth-child(4){animation-delay:.24s}
