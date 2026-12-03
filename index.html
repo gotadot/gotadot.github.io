@@ -121,7 +121,7 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 .landing h1{font-size:clamp(112px,15.5vw,224px);font-weight:500;line-height:.83;letter-spacing:-.085em;margin:0 0 28px -.055em}
 .landing h1>span{display:block}
 .landing h1>span+span{margin-top:.06em}
-.landing-period{color:var(--red)}
+.landing-letter-o{display:inline-block;width:.49em;height:.49em;margin-inline:.04em .03em;border-radius:50%;background:var(--red);color:transparent;vertical-align:.01em;line-height:1;overflow:hidden}
 .landing-description{font-size:clamp(18px,1.65vw,23px);line-height:1.5;letter-spacing:-.02em;max-width:28ch;color:#414141;margin-top:30px}
 .landing-explore{display:inline-flex;align-items:center;gap:20px;font-size:14px;font-weight:600;line-height:1.5;min-height:48px;margin-top:30px;border-bottom:1px solid #1113;transition:color .2s,border-color .2s}
 .landing-explore:hover{color:var(--red);border-color:var(--red)}
@@ -152,7 +152,7 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
   <div class="landing-inner">
     <div class="landing-copy">
       <p class="landing-label">Independent experimental studio</p>
-      <h1 id="hero-title"><span>Got A</span><span>dot<span class="landing-period">.</span></span></h1>
+      <h1 id="hero-title" aria-label="Got A dot"><span>Got A</span><span>d<span class="landing-letter-o">o</span>t</span></h1>
       <p class="landing-description">A studio dedicated to making things you probably don’t need.</p>
       <a class="landing-explore" href="#about">Explore the studio<span class="explore-line" aria-hidden="true"></span></a>
     </div>
