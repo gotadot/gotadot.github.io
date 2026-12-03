@@ -120,25 +120,27 @@ body>header.wrap .top{height:auto;min-height:50px;border:0;max-width:none;gap:24
 .product-visual{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;aspect-ratio:4/3;padding:0;overflow:hidden;border-radius:22px;background:#e7e7e3}
 .product-mockup{display:block;width:100%;height:auto;object-fit:contain}
 .motion-ready .product-mockup{transform:translateY(var(--product-shift,0px)) scale(1.06);will-change:transform}
-.contact{background:var(--paper);color:var(--ink)}
+.contact{--muted:#ffe4e4;background:var(--red);color:#fff}
 .about-inner{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,6vw,88px);padding-block:var(--section-space)}
 .contact-side>.micro{color:var(--muted)}
 .contact-side p{font-size:18px;line-height:1.6;max-width:25ch;margin:24px 0 18px;letter-spacing:-.02em}
-.contact-email{display:inline-block;font-size:16px;overflow-wrap:anywhere;border-bottom:1px solid #1113;line-height:1.6;padding-bottom:5px;transition:color .2s,border-color .2s}
-.contact-email:hover{color:var(--red);border-color:var(--red)}
+.contact-email{display:inline-block;font-size:16px;overflow-wrap:anywhere;border-bottom:1px solid #ffffff80;line-height:1.6;padding-bottom:5px;transition:color .2s,border-color .2s}
+.contact-email:hover{color:#fff;border-color:#fff}
 .contact h2{font-size:clamp(42px,4.3vw,62px)}
 .contact h2+p{max-width:48ch;font-size:16px;line-height:1.75;color:var(--muted);margin-top:24px}
-.contact-form{display:grid;gap:22px;margin-top:36px;padding:32px;border:1px solid #ffffffb3;border-radius:var(--radius);background:#ffffff66}
+.contact-form{display:grid;gap:22px;margin-top:36px;padding:32px;border:1px solid #ffffff4d;border-radius:var(--radius);background:#ffffff0d}
 .contact-form h3{font-size:34px;font-weight:500;line-height:1.2;letter-spacing:-.045em;margin-bottom:6px}
 .form-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .contact-form label{display:grid;gap:10px;font-size:14px;line-height:1.5;min-width:0}
 .contact-form label span{display:inline;font-weight:400;color:var(--muted)}
-.contact-form label .field-label{color:var(--ink)}
-.contact-form input,.contact-form textarea{width:100%;min-width:0;padding:14px 16px;border:1px solid #1111111f;border-radius:16px;background:#ffffffa8;color:var(--ink);font-size:16px;line-height:1.5;transition:border-color .2s,background .2s}
+.contact-form label .field-label{color:inherit}
+.contact-form input,.contact-form textarea{width:100%;min-width:0;padding:14px 16px;border:1px solid #1111111f;border-radius:16px;background:#fff;color:var(--ink);font-size:16px;line-height:1.5;transition:border-color .2s,background .2s}
 .contact-form input:hover,.contact-form textarea:hover{border-color:#1115}
 .contact-form input:focus,.contact-form textarea:focus{border-color:var(--red);background:#fff}
 .contact-form textarea{min-height:144px;resize:vertical}
 .contact-submit{justify-self:start}
+.contact-submit:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.contact :is(a,button,input,textarea):focus-visible{outline-color:#fff}
 .contact-form .form-help{font-size:14px;line-height:1.65;color:var(--muted);margin:0;max-width:44ch}
 .footer{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:116px;padding-block:28px;border-top:1px solid var(--line)}
 .footer .brand{font-size:17px;white-space:nowrap}
@@ -249,7 +251,7 @@ C 112 357 157 374 199 373
 C 264 375 320 337 342 281 Z" fill-rule="evenodd"/>
   </g>
 </svg>
-<h3>Doforia</h3></div><p class="summary">Turn goals into Action.</p><p class="detail">A local-first self-upgrade system by Got A dot, built around tasks, habits, focus, and meaningful progress. Designed around your life, not a platform.</p><a class="button" href="https://doforia.github.io/">Discover Doforia</a><div class="status">Free Windows Demo available</div></div><div class="product-visual product-visual-photo"><img class="product-mockup" src="/assets/doforia-desktop-mockup.jpg" alt="Doforia desktop workspace displayed on a computer monitor" width="1448" height="1086" loading="lazy" decoding="async"></div></article></section></div><section class="contact" id="contact" aria-labelledby="contact-title">
+<h3>Doforia</h3></div><p class="summary">Turn goals into Action.</p><p class="detail">A local-first self-upgrade system by Got A dot, built around tasks, habits, focus, and meaningful progress. Designed around your life, not a platform.</p><a class="button" href="https://doforia.github.io/">Discover Doforia</a><div class="status">Free Windows Demo available</div></div><div class="product-visual product-visual-photo"><img class="product-mockup" src="/assets/doforia-desktop-mockup.jpg" alt="Doforia desktop workspace displayed on a computer monitor" width="1448" height="1086" loading="lazy" decoding="async"></div></article></section></div><section class="contact" data-cursor="black" id="contact" aria-labelledby="contact-title">
   <div class="wrap about-inner">
     <div class="contact-side"><span class="micro">Contact</span><p>Questions, feedback or an idea worth exploring?</p><a class="contact-email" href="mailto:gotadotstudio@gmail.com">gotadotstudio@gmail.com</a></div>
     <div><h2 id="contact-title">Useful by design.<br>Independent by choice.</h2><p>We build tools that give people more control over their digital lives, with thoughtful design and practical technology.</p>
